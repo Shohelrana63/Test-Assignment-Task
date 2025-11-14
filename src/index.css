@@ -1,0 +1,11 @@
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: #f3f4f6;
+}
+.main-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  min-height: 100vh;
+}
